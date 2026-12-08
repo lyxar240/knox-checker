@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Knox Checker</string>
+    <string name="btn_export_log">COPY</string>
+    <string name="btn_share_log">SHARE</string>
+    <string name="btn_start_scan">START SCAN</string>
+    <string name="btn_rescan">RE-SCAN</string>
+    <string name="scan_ready">Ready. Tap START SCAN to inspect device security.</string>
+    <string name="section_knox_details">KNOX &amp; SECURITY DETAILS</string>
+    <string name="section_integrity_checks">INTEGRITY &amp; TAMPER CHECKS</string>
+    <string name="section_hardware_security">HARDWARE SECURITY &amp; TEE</string>
+    <string name="section_device_infos">DEVICE &amp; FIRMWARE INFO</string>
+    <string name="section_system_logs">SYSTEM PROPERTIES &amp; LOGS</string>
+    <string name="filter_all">ALL</string>
+    <string name="filter_knox">KNOX</string>
+    <string name="filter_selinux">AVC/SEL</string>
+    <string name="filter_boot">BOOT</string>
+    <string name="filter_errors">ERR</string>
+    <string name="toast_no_report">Please run a scan first.</string>
+    <string name="toast_copied">Report copied to clipboard.</string>
+    <string name="share_chooser_title">Share Knox Checker Report</string>
+</resources>

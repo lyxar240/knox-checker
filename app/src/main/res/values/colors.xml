@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_root">#121212</color>
+    <color name="bg_surface">#1E1E1E</color>
+    <color name="bg_toolbar">#181818</color>
+    <color name="bg_terminal">#0A0A0A</color>
+    <color name="bg_button">#252525</color>
+    <color name="bg_button_pressed">#383838</color>
+
+    <color name="border_default">#333333</color>
+    <color name="border_strong">#4D4D4D</color>
+
+    <color name="text_primary">#EEEEEE</color>
+    <color name="text_secondary">#A8A8A8</color>
+    <color name="text_muted">#777777</color>
+    <color name="text_terminal">#CCCCCC</color>
+
+    <color name="status_intact_bg">#1B3B1D</color>
+    <color name="status_intact_border">#2E7D32</color>
+    <color name="status_intact_text">#4CAF50</color>
+
+    <color name="status_tripped_bg">#3D1515</color>
+    <color name="status_tripped_border">#C62828</color>
+    <color name="status_tripped_text">#FF5252</color>
+
+    <color name="status_unknown_bg">#382A0B</color>
+    <color name="status_unknown_border">#F9A825</color>
+    <color name="status_unknown_text">#F9A825</color>
+
+    <color name="accent_progress">#4CAF50</color>
+</resources>
